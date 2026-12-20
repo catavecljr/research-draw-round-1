@@ -13,3 +13,12 @@
 各目录的 README 列出运行命令。有限搜索的范围见各报告。
 
 [对称树预印本 · Zenodo · DOI 10.5281/zenodo.25441094](https://doi.org/10.5281/zenodo.25441094)
+
+## 并行研究稿
+
+以下八份为独立批次的研究草稿，未纳入上述 Zenodo 论文。证明与计算仍需独立复核，第四批未生成最终交接清单。
+
+1. [重球法周期](parallel/1/hb/report.md) · [校准样本与误覆盖](parallel/1/shift/report.md)
+2. [公平分配](parallel/2/mnw/report.md) · [随机异常评分](parallel/2/pa/report.md)
+3. [三插入信道](parallel/3/entropy/report.md) · [偏币模式竞赛](parallel/3/race/report.md)
+4. [未观测概率估计](parallel/4/good_turing/report.md) · [网络可靠性](parallel/4/heawood/report.md)

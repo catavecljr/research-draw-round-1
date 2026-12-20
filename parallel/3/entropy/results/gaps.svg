@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="390" viewBox="0 0 800 390"><rect width="800" height="390" fill="#faf9f6"/><g fill="#173742" font-family="sans-serif"><text x="34" y="39" font-weight="bold" font-size="22">Entropy gap to second place (bits)</text>
+<rect x="55" y="268.08" width="57" height="41.92" fill="#007567"/><text x="55" y="258.08" font-size="15">0.01660</text><text x="74" y="335">7</text>
+<rect x="144" y="124.99" width="57" height="185.01" fill="#007567"/><text x="144" y="114.99" font-size="15">0.07326</text><text x="163" y="335">8</text>
+<rect x="233" y="97.00" width="57" height="213.00" fill="#007567"/><text x="233" y="87.00" font-size="15">0.08434</text><text x="252" y="335">9</text>
+<rect x="322" y="121.42" width="57" height="188.58" fill="#007567"/><text x="322" y="111.42" font-size="15">0.07467</text><text x="341" y="335">10</text>
+<rect x="411" y="133.03" width="57" height="176.97" fill="#007567"/><text x="411" y="123.03" font-size="15">0.07007</text><text x="430" y="335">11</text>
+<rect x="500" y="151.35" width="57" height="158.65" fill="#007567"/><text x="500" y="141.35" font-size="15">0.06282</text><text x="519" y="335">12</text>
+<rect x="589" y="160.56" width="57" height="149.44" fill="#007567"/><text x="589" y="150.56" font-size="15">0.05917</text><text x="608" y="335">13</text>
+<rect x="678" y="174.81" width="57" height="135.19" fill="#007567"/><text x="678" y="164.81" font-size="15">0.05353</text><text x="697" y="335">14</text>
+<text x="310" y="370">Received length n</text></g></svg>
