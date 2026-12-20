@@ -2,7 +2,7 @@
 
 Haoqin Zhang (张皓钦), Shanghai Jiao Tong University. Preprint, 21 December 2026.
 
-[Paper](primorial-thresholds.pdf) · [Typst source](paper.typ) · [Peak enumeration](finite.txt) · [Interval certificates](intervals.txt)
+[Zenodo v1 · 10.5281/zenodo.25458894](https://doi.org/10.5281/zenodo.25458894) · [Paper](primorial-thresholds.pdf) · [Typst source](paper.typ) · [Peak enumeration](finite.txt) · [Interval certificates](intervals.txt)
 
 ## 主要结果
 
@@ -22,3 +22,4 @@ Compare stdout line by line with the corresponding text files. The first program
 Compile paper.typ with Typst 0.15.2, Libertinus Serif and SimSun for the Chinese name. The earlier exploratory notes in the parent directory use a narrower parameter range and a different notation. The preprint supersedes those notes for the one-entry problem.
 
 OpenAI Codex assisted with mathematical development, writing and verification. DeepSeek assisted with batch computation code. This manuscript has not been peer reviewed.
+
