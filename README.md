@@ -6,13 +6,13 @@
 
 | 研究 | 结果与适用范围 | 复现 |
 | --- | --- | --- |
-| [完美匹配树](tree/report.md) · [六页论文](tree/paper.pdf) | 对指定十点核心的对称参数族，末三项不等式的失败集合为有限整数区间或空集。 | [代码与证书](tree/) |
+| [完美匹配树](tree/report.md) · [修订版论文](tree/paper.pdf) | 对指定十点核心的对称参数族，末三项不等式的失败集合为有限整数区间或空集。 | [代码与证书](tree/) |
 | [孤独跑者谱](runner/report.md) | 单项倍增族的最大孤独度公式及变维有理偏差构造。固定维数的偏差上界仍待解决。 | [代码与数据](runner/) |
 | [共形预测](conformal/report.md) | 在独立同分布的行、均匀边缘和最小阈值选择下，给出两列最坏平均覆盖率公式及多列界。 | [代码与数据](conformal/) |
 
 各目录的 README 列出运行命令。有限搜索的范围见各报告。
 
-[对称树预印本 · Zenodo · DOI 10.5281/zenodo.25441094](https://doi.org/10.5281/zenodo.25441094)
+[对称树预印本第一版 · Zenodo · DOI 10.5281/zenodo.25441094](https://doi.org/10.5281/zenodo.25441094)
 
 ## 并行研究稿
 
@@ -22,3 +22,4 @@
 2. [公平分配](parallel/2/mnw/report.md) · [随机异常评分](parallel/2/pa/report.md)
 3. [三插入信道](parallel/3/entropy/report.md) · [偏币模式竞赛](parallel/3/race/report.md)
 4. [未观测概率估计](parallel/4/good_turing/report.md) · [网络可靠性](parallel/4/heawood/report.md)
+
